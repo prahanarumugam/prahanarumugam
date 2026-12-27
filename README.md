@@ -1,41 +1,21 @@
-<div align="center">
+<img src="assets/sketch.svg" width="100%" alt="Prahan. I make small things with Arduino. Hand-drawn wiring of NightGuard: PIR sensor to Arduino to relay module to alarm, with a battery and on/off switch for the alarm." />
 
-<img src="assets/hero.svg" width="100%" alt="Hi, I'm Prahan. I love figuring out how electronics work, I build small projects with Arduino and ESP32, and I am learning Embedded C." />
+I'm a student who likes finding out how electronic parts work. Mostly Arduino and ESP32, sensors and IoT, with C / C++ and Python. I also like making 3D games and web apps.
 
-<br/>
+## Things I've made
 
-<img src="https://skillicons.dev/icons?i=arduino,c,cpp,python,react,threejs,blender,git,github&perline=9" alt="Arduino, C, C++, Python, React, Three.js, Blender, Git, GitHub" />
+**[NightGuard](https://github.com/prahanarumugam/NightGuard)**: a PIR sensor notices movement and the Arduino switches an alarm on through a relay. The alarm has its own power supply.
 
-</div>
+**[Keyboard Presser 2.0](https://github.com/prahanarumugam/servo-keyboard-button-presser)**: a servo motor that physically presses a keyboard key.
 
-## About me
+**[Buzzer Melody](https://github.com/prahanarumugam/buzzer-melody-)**: plays a scale from C4 to C5 on a passive buzzer.
 
-I'm a student interested in electronics, Arduino and IoT. I enjoy learning how electronic components work and building small projects. I like Arduino and ESP32, sensors, IoT, C / C++, Python, and making 3D games and web apps.
+**TIMEPORTAL**: a 3D history game in the browser. You fly a time machine through the centuries, walk around 13 worlds like Ancient Egypt, Rome and the Chola Empire, and ask a robot guide called Chronos about them. Built with React, Three.js, Python and Blender, with help from AI coding tools. The code is private for now.
 
-## My projects
+## Learning right now
 
-<img src="assets/timeportal.svg" width="100%" alt="TIMEPORTAL: a 3D history game in the browser. Fly a time machine through the centuries, walk around 13 historical worlds like Ancient Egypt, Rome and the Chola Empire, and talk to an AI robot guide called Chronos. Made with React, Three.js, Python and Blender, with help from AI coding tools. The code is private for now." />
+Embedded C, Arduino programming, sensors and automation, and IoT.
 
-<a href="https://github.com/prahanarumugam/NightGuard"><img src="assets/nightguard.svg" width="100%" alt="NightGuard: a motion alarm with an Arduino, a PIR sensor and a relay module. The prototype has its own alarm power supply and an ON/OFF switch." /></a>
+## Streak
 
-<a href="https://github.com/prahanarumugam/servo-keyboard-button-presser"><img src="assets/keyboard.svg" width="100%" alt="Keyboard Presser 2.0: an Arduino project that uses a servo motor to press a keyboard key." /></a>
-
-<a href="https://github.com/prahanarumugam/buzzer-melody-"><img src="assets/buzzer.svg" width="100%" alt="Buzzer Melody: a simple Arduino project that plays melodies using a buzzer." /></a>
-
-<sub>Click a card to open its code. TIMEPORTAL was made with help from AI coding tools.</sub>
-
-## Currently learning
-
-<img src="assets/learning.svg" width="100%" alt="Currently learning: Embedded C, Arduino programming, sensors and automation, IoT development." />
-
-## GitHub streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=prahanarumugam&hide_border=true&border_radius=18&background=2b1b52&ring=e8c27a&fire=ff7aa2&stroke=6a55a8&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=7cf2c9&sideLabels=d9d0f5&dates=a99bd6" width="100%" alt="Prahan's GitHub contribution streak" />
-
-<br/><br/>
-
-**Thanks for visiting my profile!**
-
-</div>
+<img src="https://streak-stats.demolab.com?user=prahanarumugam&border_radius=4&background=fbf9f2&border=d8d3c4&stroke=d8d3c4&ring=2456a6&fire=b23a2f&currStreakNum=2b2b33&sideNums=2b2b33&currStreakLabel=2456a6&sideLabels=2b2b33&dates=6b6b75" width="100%" alt="Prahan's GitHub contribution streak" />
