@@ -9,8 +9,12 @@ I enjoy learning how electronic components work and building small projects.
 - Electronics and sensors
 - IoT projects
 - C / C++ and Python
+- 3D games and web apps
 
 ## My Projects
+
+### TIMEPORTAL
+A 3D history game that runs in the browser. You pick an explorer, fly a time machine through the centuries, walk around 13 historical worlds such as Ancient Egypt, Rome and the Chola Empire, and talk to an AI robot guide called Chronos. Made with React, Three.js, Python and Blender, with help from AI coding tools. The code is private for now.
 
 ### [NightGuard](https://github.com/prahanarumugam/NightGuard)
 An Arduino-based motion detection alarm using a PIR sensor and relay module. The current prototype uses a separate alarm power supply and an ON/OFF switch.
