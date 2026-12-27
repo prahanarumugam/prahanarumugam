@@ -4,13 +4,15 @@ I'm a student who likes finding out how electronic parts work. Mostly Arduino an
 
 ## Things I've made
 
-**[NightGuard](https://github.com/prahanarumugam/NightGuard)**: a PIR sensor notices movement and the Arduino switches an alarm on through a relay. The alarm has its own power supply.
+<a href="https://github.com/prahanarumugam/NightGuard"><img src="assets/nightguard.svg" width="100%" alt="NightGuard: a PIR sensor notices movement and the Arduino switches an alarm on through a relay. The alarm has its own power supply." /></a>
 
-**[Keyboard Presser 2.0](https://github.com/prahanarumugam/servo-keyboard-button-presser)**: a servo motor that physically presses a keyboard key.
+<a href="https://github.com/prahanarumugam/servo-keyboard-button-presser"><img src="assets/keyboard.svg" width="100%" alt="Keyboard Presser 2.0: a servo motor that physically presses a keyboard key." /></a>
 
-**[Buzzer Melody](https://github.com/prahanarumugam/buzzer-melody-)**: plays a scale from C4 to C5 on a passive buzzer.
+<a href="https://github.com/prahanarumugam/buzzer-melody-"><img src="assets/buzzer.svg" width="100%" alt="Buzzer Melody: plays a scale from C4 to C5 on a passive buzzer." /></a>
 
-**TIMEPORTAL**: a 3D history game in the browser. You fly a time machine through the centuries, walk around 13 worlds like Ancient Egypt, Rome and the Chola Empire, and ask a robot guide called Chronos about them. Built with React, Three.js, Python and Blender, with help from AI coding tools. The code is private for now.
+<img src="assets/timeportal.svg" width="100%" alt="TIMEPORTAL: a 3D history game in the browser. Fly a time machine, walk around 13 worlds and ask the robot guide Chronos about them. Built with React, Three.js, Python and Blender, with help from AI coding tools. Private for now." />
+
+Tap a card to see its code. I built TIMEPORTAL with help from AI coding tools.
 
 ## Learning right now
 
