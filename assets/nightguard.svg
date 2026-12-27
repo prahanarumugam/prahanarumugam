@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 190" width="850" height="190">
+<style>
+text{font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;fill:#d9d0f5}
+.h{fill:#fff;font-weight:700}
+.m{font-family:Consolas,Menlo,monospace;fill:#e8c27a;font-size:14px}
+.t{fill:none;stroke:#e8c27a;stroke-opacity:.38;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.p{fill:none;stroke:#7cf2c9;stroke-width:3;stroke-linecap:round;stroke-dasharray:6 94;animation:run 3.6s linear infinite}
+@keyframes run{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+.wv{opacity:0;animation:wv 1.8s ease-out infinite}@keyframes wv{30%{opacity:1}100%{opacity:0}}.eye{animation:e 1.8s infinite}@keyframes e{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a2470"/><stop offset="1" stop-color="#1e1340"/></linearGradient>
+<pattern id="v" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.3" fill="#fff" opacity=".09"/></pattern></defs>
+<rect width="850" height="190" rx="18" fill="url(#bg)"/><rect width="850" height="190" rx="18" fill="url(#v)"/>
+<rect x="8" y="8" width="834" height="174" rx="12" fill="none" stroke="#fff" stroke-opacity=".12"/>
+<text class="h" x="36" y="52" font-size="27">NightGuard</text><text class="" x="36" y="88" font-size="17">A motion alarm with an Arduino, a PIR sensor and a relay module.</text><text class="" x="36" y="113" font-size="17">The prototype has its own alarm power supply and an ON/OFF switch.</text><text class="m" x="36" y="166">PIR sensor → Arduino → relay → alarm</text><path class="t" d="M340 161H560L590 134H650"/><path class="p" pathLength="100" style="animation-delay:0s" d="M340 161H560L590 134H650"/><path class="wv" style="animation-delay:0.0s" d="M704 66Q678 95 704 124" fill="none" stroke="#ff7aa2" stroke-width="4" stroke-linecap="round"/><path class="wv" style="animation-delay:0.5s" d="M686 54Q652 95 686 136" fill="none" stroke="#ff7aa2" stroke-width="4" stroke-linecap="round"/><path class="wv" style="animation-delay:1.0s" d="M668 42Q626 95 668 148" fill="none" stroke="#ff7aa2" stroke-width="4" stroke-linecap="round"/><rect x="716" y="62" width="76" height="76" rx="10" fill="#1e1340" stroke="#e8c27a" stroke-width="3"/><circle cx="754" cy="100" r="27" fill="#f4f0ff"/><circle class="eye" cx="754" cy="100" r="9" fill="#ff7aa2"/></svg>

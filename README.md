@@ -1,76 +1,41 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi%2C%20I%27m%20Prahan&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Electronics%20%E2%80%A2%20Arduino%20%E2%80%A2%20IoT&descAlignY=60" width="100%" alt="Hi, I'm Prahan. Electronics, Arduino and IoT" />
+<img src="assets/hero.svg" width="100%" alt="Hi, I'm Prahan. I love figuring out how electronics work, I build small projects with Arduino and ESP32, and I am learning Embedded C." />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=520&lines=Student+who+loves+electronics;Building+with+Arduino+and+ESP32;Making+3D+games+and+web+apps;Currently+learning+Embedded+C" alt="Student who loves electronics, building with Arduino and ESP32" />
-
-</div>
-
-## 👋 About Me
-
-I'm a student interested in electronics, Arduino and IoT. I enjoy learning how electronic components work and building small projects.
-
-- 🔌 Arduino and ESP32
-- 📡 Electronics, sensors and IoT projects
-- 💻 C / C++ and Python
-- 🎮 3D games and web apps
-
-## 🧰 Tools I Use
-
-<div align="center">
+<br/>
 
 <img src="https://skillicons.dev/icons?i=arduino,c,cpp,python,react,threejs,blender,git,github&perline=9" alt="Arduino, C, C++, Python, React, Three.js, Blender, Git, GitHub" />
 
 </div>
 
-## 🚀 My Projects
+## About me
 
-### ⏳ TIMEPORTAL
-A 3D history game that runs in the browser. You pick an explorer, fly a time machine through the centuries, walk around 13 historical worlds such as Ancient Egypt, Rome and the Chola Empire, and talk to an AI robot guide called Chronos.
+I'm a student interested in electronics, Arduino and IoT. I enjoy learning how electronic components work and building small projects. I like Arduino and ESP32, sensors, IoT, C / C++, Python, and making 3D games and web apps.
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
+## My projects
 
-Made with help from AI coding tools. The code is private for now.
+<img src="assets/timeportal.svg" width="100%" alt="TIMEPORTAL: a 3D history game in the browser. Fly a time machine through the centuries, walk around 13 historical worlds like Ancient Egypt, Rome and the Chola Empire, and talk to an AI robot guide called Chronos. Made with React, Three.js, Python and Blender, with help from AI coding tools. The code is private for now." />
 
-### 🛡️ [NightGuard](https://github.com/prahanarumugam/NightGuard)
-An Arduino-based motion detection alarm using a PIR sensor and relay module. The current prototype uses a separate alarm power supply and an ON/OFF switch.
+<a href="https://github.com/prahanarumugam/NightGuard"><img src="assets/nightguard.svg" width="100%" alt="NightGuard: a motion alarm with an Arduino, a PIR sensor and a relay module. The prototype has its own alarm power supply and an ON/OFF switch." /></a>
 
-```mermaid
-flowchart LR
-    A[PIR sensor] --> B[Arduino] --> C[Relay module] --> D[Alarm]
-    E[Separate power supply] --> D
-```
+<a href="https://github.com/prahanarumugam/servo-keyboard-button-presser"><img src="assets/keyboard.svg" width="100%" alt="Keyboard Presser 2.0: an Arduino project that uses a servo motor to press a keyboard key." /></a>
 
-### ⌨️ [Keyboard Presser 2.0](https://github.com/prahanarumugam/servo-keyboard-button-presser)
-An Arduino project that uses a servo motor to press a keyboard key.
+<a href="https://github.com/prahanarumugam/buzzer-melody-"><img src="assets/buzzer.svg" width="100%" alt="Buzzer Melody: a simple Arduino project that plays melodies using a buzzer." /></a>
 
-### 🎵 [Buzzer Melody](https://github.com/prahanarumugam/buzzer-melody-)
-A simple Arduino project that plays melodies using a buzzer.
+<sub>Click a card to open its code. TIMEPORTAL was made with help from AI coding tools.</sub>
 
-## 📚 Currently Learning
+## Currently learning
 
-| Topic | Focus |
-| --- | --- |
-| 🧠 Embedded C | Programming close to the hardware |
-| 🤖 Arduino | Writing and wiring projects |
-| 🌡️ Sensors and automation | Making things react |
-| 🌐 IoT development | Connecting devices |
+<img src="assets/learning.svg" width="100%" alt="Currently learning: Embedded C, Arduino programming, sensors and automation, IoT development." />
 
-## 🔥 GitHub Streak
+## GitHub streak
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=prahanarumugam&theme=tokyonight&hide_border=true" alt="Prahan's GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=prahanarumugam&hide_border=true&border_radius=18&background=2b1b52&ring=e8c27a&fire=ff7aa2&stroke=6a55a8&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=7cf2c9&sideLabels=d9d0f5&dates=a99bd6" width="100%" alt="Prahan's GitHub contribution streak" />
 
-</div>
-
-<div align="center">
+<br/><br/>
 
 **Thanks for visiting my profile!**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" alt="" />
 
 </div>

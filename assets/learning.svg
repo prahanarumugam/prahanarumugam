@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 204" width="850" height="204">
+<style>
+text{font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;fill:#d9d0f5}
+.h{fill:#fff;font-weight:700}
+.m{font-family:Consolas,Menlo,monospace;fill:#e8c27a;font-size:14px}
+.t{fill:none;stroke:#e8c27a;stroke-opacity:.38;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.p{fill:none;stroke:#7cf2c9;stroke-width:3;stroke-linecap:round;stroke-dasharray:6 94;animation:run 3.6s linear infinite}
+@keyframes run{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a2470"/><stop offset="1" stop-color="#1e1340"/></linearGradient>
+<pattern id="v" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.3" fill="#fff" opacity=".09"/></pattern></defs>
+<rect width="850" height="204" rx="18" fill="url(#bg)"/><rect width="850" height="204" rx="18" fill="url(#v)"/>
+<rect x="8" y="8" width="834" height="188" rx="12" fill="none" stroke="#fff" stroke-opacity=".12"/>
+<path class="t" d="M292 52H330L352 82H360"/><path class="p" pathLength="100" style="animation-delay:0.0s" d="M292 52H330L352 82H360"/><path class="t" d="M292 152H330L352 122H360"/><path class="p" pathLength="100" style="animation-delay:0.8s" d="M292 152H330L352 122H360"/><path class="t" d="M558 52H520L498 82H490"/><path class="p" pathLength="100" style="animation-delay:1.6s" d="M558 52H520L498 82H490"/><path class="t" d="M558 152H520L498 122H490"/><path class="p" pathLength="100" style="animation-delay:2.4000000000000004s" d="M558 152H520L498 122H490"/><text class="h" x="276" y="58" font-size="20" text-anchor="end">Embedded C</text><circle cx="292" cy="52" r="6" fill="#2b1b52" stroke="#e8c27a" stroke-width="3"/><text class="h" x="276" y="158" font-size="20" text-anchor="end">Arduino programming</text><circle cx="292" cy="152" r="6" fill="#2b1b52" stroke="#e8c27a" stroke-width="3"/><text class="h" x="574" y="58" font-size="20" text-anchor="start">Sensors and automation</text><circle cx="558" cy="52" r="6" fill="#2b1b52" stroke="#e8c27a" stroke-width="3"/><text class="h" x="574" y="158" font-size="20" text-anchor="start">IoT development</text><circle cx="558" cy="152" r="6" fill="#2b1b52" stroke="#e8c27a" stroke-width="3"/><rect x="360" y="58" width="130" height="88" rx="10" fill="#130c2b" stroke="#e8c27a" stroke-width="3"/><circle cx="376" cy="74" r="4" fill="#e8c27a"/><text x="425" y="108" text-anchor="middle" font-size="18" class="h">Learning</text></svg>
